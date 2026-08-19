@@ -18,14 +18,14 @@ public class AlbumsService {
     
     public List<Albums> buscarAlbums(){
         List<Albums> album = new ArrayList<>();
-        album.add(new Albums("Kill 'Em All", "Primer álbum de Metallica, publicado por el sello independiente Megaforce Records.", "https://cdn.media.amplience.net/i/metallica/kill-em-all_cover"));
-        album.add(new Albums("…And Justice for All", "El cuarto álbum de la banda contiene nueve canciones.", "https://cdn.media.amplience.net/i/metallica/and-justice-for-all_cover"));
-        album.add(new Albums("The Black Album", "El quinto álbum de Metallica es comúnmente conocido como “El Álbum Negro” por su portada.", "https://cdn.media.amplience.net/i/metallica/the-black-album_cover"));
-        album.add(new Albums("Master Of Puppets", "Tercer álbum de Metallica fue el primero en su carrera publicado por Elektra Records.", "https://cdn.media.amplience.net/i/metallica/master-of-puppets_cover?fmt=auto&maxW=1050"));
-        album.add(new Albums("Rust In Peace", "Cuarto álbum de estudio de la banda estadounidense de thrash metal Megadeth", "https://www.megadeth.com/cdn/shop/files/RIP_1300.jpg?v=1750369172&width=360"));
-        album.add(new Albums("The Book of Souls", "Decimosexto álbum de estudio de la banda británica de heavy metal Iron Maiden.", "https://www.ironmaiden.com/files/2024/08/16_TheBookOfSouls.jpg"));
-        album.add(new Albums("Abnormalize", "Segundo sencillo principal de Ling Tosite Sigure.", "https://www.sonymusic.co.jp/adm_image/common/artist_image/70005000/70005451/jacket_image/30898.jpg?1787006279978"));
-        album.add(new Albums("The Bodyguard", "Es la banda sonora de la película El guardaespaldas, estrenada el 17 de noviembre de 1992.", "https://cdn-p.smehost.net/sites/5bc7eb1a2a034f359ad99734583ec240/wp-content/uploads/2018/11/04_thebodyguard_v2-1024x1024.jpg"));
+        album.add(new Albums("Kill 'Em All", "Primer álbum de Metallica, publicado por el sello independiente Megaforce Records.", "https://www.emp-online.com/dw/image/v2/BBQV_PRD/on/demandware.static/-/Sites-master-emp/default/dwbe5ab589/images/2/7/8/2/278216a-emp.jpg?sfrm=png"));
+        album.add(new Albums("…And Justice for All", "El cuarto álbum de la banda contiene nueve canciones.", "https://enterprise-ecommerce-store-images.freetls.fastly.net/resize?u=aHR0cHM6Ly9lY29tbWVyY2UtcHVibGljLWFzc2V0cy5zdG9yYWdlLmdvb2dsZWFwaXMuY29tLzA3MGI5MWQ5LTQxYzAtNDVhYi05Zjc2LWVjM2I4M2IxNmFlMS8yMDIzLzgvMTcvMjAvMzUvMmYwYzMyYzctNGY5MS00Zjk0LTk4YzEtZWVlZjFiZmI2Mzhm&mode=contain&width=1200&v=1"));
+        album.add(new Albums("The Black Album", "El quinto álbum de Metallica es comúnmente conocido como “El Álbum Negro” por su portada.", "https://i.ebayimg.com/images/g/Cn4AAeSwxVVpnpKx/s-l1200.jpg"));
+        album.add(new Albums("Master Of Puppets", "Tercer álbum de Metallica fue el primero en su carrera publicado por Elektra Records.", "https://upload.wikimedia.org/wikipedia/en/b/b2/Metallica_-_Master_of_Puppets_cover.jpg?utm_source=en.wikipedia.org&utm_campaign=index&utm_content=original"));
+        album.add(new Albums("Rust In Peace", "Cuarto álbum de estudio de la banda estadounidense de thrash metal Megadeth", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTp13rIjfB2SZqMkaWHNWEXJeh2oYJKrH2uqfOdpoF_YulPQkm7JbD4_XY&s=10"));
+        album.add(new Albums("The Book of Souls", "Decimosexto álbum de estudio de la banda británica de heavy metal Iron Maiden.", "https://i.pinimg.com/736x/99/50/eb/9950eb5817f052fa96272508a1be21d7.jpg"));
+        album.add(new Albums("Abnormalize", "Segundo sencillo principal de Ling Tosite Sigure.", "https://static.wikitide.net/bandoriwiki/1/15/Abnormalize_Game_Cover.png"));
+        album.add(new Albums("The Bodyguard", "Es la banda sonora de la película El guardaespaldas, estrenada el 17 de noviembre de 1992.", "https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTHX2UVcYK7P15yqr5UMGLFASZRwolesfOdDW3uKpp6e8-iM4i7Y0nQMBkE&s=10"));
         
         return album;
     }
